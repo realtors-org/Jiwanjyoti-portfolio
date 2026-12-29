@@ -63,12 +63,16 @@ form?.addEventListener('submit', async (event) => {
       data._subject = `New growth conversation — ${data.company || data.name}`;
       data._template = 'table';
       const response = await fetch(FORM_ENDPOINT, { method: 'POST', headers: { 'Content-Type': 'application/json', Accept: 'application/json' }, body: JSON.stringify(data) });
-      if (!response.ok) throw new Error('Submission failed');
+      const result = await response.json().catch(() => ({}));
+      if (!response.ok || result.success === false) throw new Error(result.message || 'Submission failed');
       form.reset();
-      status.textContent = 'Thanks — your message has been sent to Jiwanjyoti’s Gmail inbox. I’ll be in touch soon.';
+      status.textContent = 'Thanks — your message has been sent to the contact inbox. I’ll be in touch soon.';
       status.classList.add('success');
     } catch (error) {
-      status.textContent = 'Something went wrong. Please email aurigloberealty@gmail.com directly.';
+      const message = String(error?.message || '');
+      status.textContent = /activation|confirm/i.test(message)
+        ? 'The form still needs email activation. Please confirm the FormSubmit email sent to aurigloberealty@gmail.com, then try again.'
+        : 'Something went wrong. Please email aurigloberealty@gmail.com directly.';
       status.classList.add('error');
     }
     return;
