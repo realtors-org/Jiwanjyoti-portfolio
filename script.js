@@ -1,4 +1,4 @@
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/9758db26bb39a0e6d5ba1e95903ae212";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/jiwanjyotibanerjee@gmail.com";
 
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.primary-nav');
@@ -71,15 +71,15 @@ form?.addEventListener('submit', async (event) => {
     } catch (error) {
       const message = String(error?.message || '');
       status.textContent = /activation|confirm/i.test(message)
-        ? 'The form still needs email activation. Please confirm the FormSubmit email sent to aurigloberealty@gmail.com, then try again.'
-        : 'Something went wrong. Please email aurigloberealty@gmail.com directly.';
+        ? 'The form still needs email activation. Please confirm the FormSubmit email sent to jiwanjyotibanerjee@gmail.com, then try again.'
+        : 'Something went wrong. Please email jiwanjyotibanerjee@gmail.com directly.';
       status.classList.add('error');
     }
     return;
   }
   const subject = encodeURIComponent(`Growth conversation — ${data.company || data.name}`);
   const body = encodeURIComponent(`Name: ${data.name}\nWork email: ${data.email}\nCompany: ${data.company || 'Not provided'}\nWebsite: ${data.website || 'Not provided'}\nGoal: ${data.goal}\nEstimated requirement: ${data.requirement || 'Not provided'}\n\nAdditional details:\n${data.details || 'Not provided'}`);
-  window.location.href = `mailto:aurigloberealty@gmail.com?subject=${subject}&body=${body}`;
+  window.location.href = `mailto:jiwanjyotibanerjee@gmail.com?subject=${subject}&body=${body}`;
   status.textContent = 'Your email app should open with the message ready to send.';
   status.classList.add('success');
   if (typeof window.gtag === 'function') window.gtag('event', 'form_submit', { method: 'mailto' });

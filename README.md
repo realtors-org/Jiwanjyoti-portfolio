@@ -14,7 +14,7 @@ python3 -m http.server 8000
 
 ## Contact form
 
-The form submits to FormSubmit's AJAX endpoint for delivery to `aurigloberealty@gmail.com`, with a direct email fallback visible in the contact section. The first live submission may require FormSubmit's one-time email confirmation for the destination inbox.
+The form submits to FormSubmit's AJAX endpoint for delivery to `jiwanjyotibanerjee@gmail.com`, with a direct email fallback visible in the contact section. The first live submission may require FormSubmit's one-time email confirmation for the destination inbox.
 
 ## Before launch
 
