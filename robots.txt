@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://dipzs.github.io/Jiwanjyoti-portfolio/sitemap.xml
+Sitemap: https://realtors-org.github.io/Jiwanjyoti-portfolio/sitemap.xml
