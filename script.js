@@ -1,4 +1,4 @@
-const FORM_ENDPOINT = "https://formsubmit.co/ajax/aurigloberealty@gmail.com";
+const FORM_ENDPOINT = "https://formsubmit.co/ajax/9758db26bb39a0e6d5ba1e95903ae212";
 
 const menuButton = document.querySelector('.menu-toggle');
 const nav = document.querySelector('.primary-nav');
